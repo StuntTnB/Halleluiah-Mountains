@@ -1,0 +1,6 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "building",
+	"ingredients": [ "floating_peaks:peak_stone", "minecraft:vine" ],
+	"result": { "id": "floating_peaks:mossy_peak_stone", "count": 1 }
+}

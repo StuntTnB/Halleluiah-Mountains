@@ -1,0 +1,7 @@
+{
+	"variants": {
+		"axis=x": { "model": "floating_peaks:block/peak_stone", "x": 90, "y": 90 },
+		"axis=y": { "model": "floating_peaks:block/peak_stone" },
+		"axis=z": { "model": "floating_peaks:block/peak_stone", "x": 90 }
+	}
+}

@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "floating_peaks",
+	"version": "${version}",
+	"name": "Floating Peaks",
+	"description": "Rare, habitable floating pillar-mountains with ponds, jungle, hanging vines and waterfalls that spill into the clouds. Inspired by the floating mountains of the movies.",
+	"authors": [],
+	"license": "MIT",
+	"icon": "assets/floating_peaks/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.floatingpeaks.FloatingPeaks"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

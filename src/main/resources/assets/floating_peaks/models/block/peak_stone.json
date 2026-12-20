@@ -1,0 +1,7 @@
+{
+	"parent": "minecraft:block/cube_column",
+	"textures": {
+		"end": "floating_peaks:block/peak_stone_top",
+		"side": "floating_peaks:block/peak_stone_side"
+	}
+}

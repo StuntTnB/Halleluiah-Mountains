@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/cube_all",
+	"textures": {
+		"all": "floating_peaks:block/luminous_moss"
+	}
+}

@@ -1,0 +1,7 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "building",
+	"key": { "#": "floating_peaks:peak_stone" },
+	"pattern": [ "##", "##" ],
+	"result": { "id": "floating_peaks:polished_peak_stone", "count": 4 }
+}

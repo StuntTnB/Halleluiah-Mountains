@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:block",
+	"pools": [
+		{
+			"rolls": 1,
+			"bonus_rolls": 0,
+			"entries": [ { "type": "minecraft:item", "name": "floating_peaks:peak_stone" } ],
+			"conditions": [ { "condition": "minecraft:survives_explosion" } ]
+		}
+	],
+	"random_sequence": "floating_peaks:blocks/peak_stone"
+}
