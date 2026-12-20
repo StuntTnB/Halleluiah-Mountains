@@ -1,0 +1,9 @@
+-proc:none
+-Xmaxerrs
+500
+-d
+/tmp/claude-0/-home-claude/071e3058-4a26-5566-9fef-0317c88bd121/scratchpad/jout
+src/main/java/com/floatingpeaks/FloatingPeaks.java
+src/main/java/com/floatingpeaks/ModFeatures.java
+src/main/java/com/floatingpeaks/worldgen/FloatingPeakFeature.java
+src/main/java/com/floatingpeaks/ModBlocks.java
