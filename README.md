@@ -1,6 +1,6 @@
 # Floating Peaks (Fabric, Minecraft Java 26.2)
 
-Rare floating pillar-mountains inspired by the floating mountains from the movies. Each cluster is a big
+Rare floating pillar-mountains inspired by the floating mountains from the movie Avatar. Each cluster is a big
 central spire plus 1-3 smaller satellite spires, with near-vertical striated cliffs that taper to a point
 underneath.
 
